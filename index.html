@@ -2,118 +2,249 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thalia Joyería</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="description" content="jayeria, anillos, ">
-    <meta name="keywords" content="joyeria, anillos, brazaletes, oro, plata,">
-    <link rel="shortcut icons" href="img/icono.png" type="img/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thalia Joyería</title>
+  <link rel="stylesheet" href="style.css">
+  <title>Thalia Joyería | Oro, Plata y Exclusividad</title>
+
+
+  <!-- SEO básico -->
+  <meta name="description"
+    content="Thalia Joyería ofrece anillos, brazaletes y accesorios exclusivos en oro y plata para mujer y hombre. Calidad, diseño y elegancia.">
+  <meta name="keywords" content="joyería, joyeria, anillos, brazaletes, oro, plata, collares, aretes, Thalia Joyería">
+  <meta name="author" content="Thalia Joyería">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Thalia Joyería" />
+  <meta property="og:description" content="Joyas finas en oro y plata para cada momento especial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+
+  <link rel="icon" href="img/ICONOTHALIA2.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+
+
+
 </head>
 
 <body>
-    <!-- NAVBAR -->
-    <header class="navbar">
-        <h1>THALIA JOYERIA</h1>
-
-        <nav>
-            <ul>
-                <li><a id="oro-valor">Cargando...</a></li>
-                <li><a href="#1">MUJER</a></li>
-                <li><a href="#2">HOMBRE</a></li>
-                <li><a href="#3">SOMOS</a></li>
-                <li><a href="#4">CONTACTANOS</a></li>
-                <li><a href="#5">Inicia</a></li>
-                <li><a href="#6">🛒</a></li>
-                <li><a href="#"><i class="fa-solid fa-cart-shopping"></i></a></li>
-                <!-- <div class="icons">
-                    <button id="bw" title="Cambiar modo">🌓</button>
-                </div> -->
-            </ul>
-
-        </nav>
-
-    </header>
-
-    <!-- VIDEO CONTROLADO POR SCROLL -->
-    <div class="video-scroll">
-        <video id="scrollVideo" preload="auto" muted>
-            <source src="videos/freepik__un-fondo-negro-con-una-simple-luz-top-brillando-un__64982.mp4"
-                type="video/mp4">
-        </video>
-        <div class="video-text">
-        </div>
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar" role="banner">
+    <div class="navbar__brand">
+      <a href="#inicio" class="navbar__logo" aria-label="Ir al inicio">
+        THALIA JOYERÍA
+      </a>
+      <span id="oro-valor" class="navbar__oro">Oro: cargando...</span>
     </div>
 
-    <!-- BRAZALETES -->
-    <section class="productos">
-        <h2>BRAZALETES</h2>
-        <div class="grid">
-            <div class="producto"><img src="img/Brazalete1.jpg" loading="lazy" alt="brazalete1">
-                <p>Brazalete 1</p>
-            </div>
-            <div class="producto"><img src="img/Brazalete2.jpg" loading="lazy" alt="brazalete2">
-                <p>Brazalete 2</p>
-            </div>
-            <div class="producto"><img src="img/Brazalete3.jpg" loading="lazy" alt="brazalete3">
-                <p>Brazalete 3</p>
-            </div>
-            <div class="producto"><img src="img/brazalete4.png" loading="lazy" alt="brazalete4">
-                <p>Brazalete 4</p>
-            </div>
+    <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false"
+      aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="navbar__nav" aria-label="Navegación principal">
+      <ul id="navMenu">
+        <li><a href="#mujer">Mujer</a></li>
+        <li><a href="#hombre">Hombre</a></li>
+        <li><a href="#brazaletes">Brazaletes</a></li>
+        <li><a href="#somos">Thalia</a></li>
+        <li><a href="#contacto">Contáctanos</a></li>
+        <li><a href="#carrito">Carrito</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <a href="#carrito" class="icon-btn" aria-label="Ver carrito">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </a>
+      <button id="modeToggle" class="icon-btn" title="Cambiar modo de color" aria-label="Cambiar modo de color">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO VIDEO INTRO ===== -->
+  <main>
+    <section class="hero" id="inicio" aria-label="Video introductorio Thalia Joyería">
+      <video id="scrollVideo" class="hero__video" preload="auto" muted autoplay playsinline>
+        <source src="videos/freepik__un-fondo-negro-con-una-simple-luz-top-brillando-un__64982.mp4" type="video/mp4" />
+        Tu navegador no soporta video HTML5.
+      </video>
+
+      <div class="hero__overlay">
+        <div class="hero__content">
+          <h1>Brilla con elegancia</h1>
+          <p>Joyas que cuentan tu historia en oro y plata de alta pureza.</p>
         </div>
+        <button class="hero__skip" id="skipIntro" aria-label="Saltar introducción">
+          Saltar intro <i class="fa-solid fa-angles-down"></i>
+        </button>
+      </div>
     </section>
 
-    <!-- SECCIÓN MUJER -->
-    <section class="banner">
-        <img src="img/freepik__joyeria-women-anilllos-en-cajas-dentro-de-las-caja__80696.png" loading="lazy" alt="Mujer joyería">
-        <div class="texto-banner">
-            <h3>Perfecta estilo<br>para resaltar tu belleza</h3>
-        </div>
+    <!-- ===== BRAZALETES ===== -->
+    <section class="section productos" id="brazaletes">
+      <header class="section__header">
+        <h2>Brazaletes</h2>
+        <p>Piezas delicadas que realzan cada movimiento.</p>
+      </header>
+      <div class="grid">
+        <article class="card producto" data-name="Brazalete baño de oro" data-price="400500"
+          data-img="img/Brazalete1.jpg">
+          <img src="img/Brazalete1.jpg" loading="lazy" alt="Brazalete baño de oro" />
+          <h3>Brazaletes minimalistas en acero inoxidable</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Brazalete de oro tallado a mano" data-price="650500"
+          data-img="img/Brazalete2.jpg">
+          <img src="img/Brazalete2.jpg" loading="lazy" alt="Brazalete de oro tallado a mano" />
+          <h3>Brazaletes modernos con acabados de alta calidad</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Brazalete de oro figuras de leon" data-price="880500"
+          data-img="img/Brazalete3.jpg">
+          <img src="img/Brazalete3.jpg" loading="lazy" alt="Brazalete 3" />
+          <h3>Brazaletes elegantes con brillo duradero</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Brazalete " data-price="520000" data-img="img/brazalete4.png">
+          <img src="img/brazalete4.png" loading="lazy" alt="Brazalete 4" />
+          <h3>Brazaletes estilo premium, ligeros y sofisticados,</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+      </div>
     </section>
 
-    <!-- ANILLOS -->
-    <section class="productos">
-        <h2>ANILLOS</h2>
-        <div class="grid">
-            <div class="producto"><img src="img/285070-300-300.png" loading="lazy" alt="anillo1">
-                <p>Anillo 1</p>
-            </div>
-            <div class="producto"><img src="img/285343-300-300.png" loading="lazy" alt="anillo2">
-                <p>Anillo 2</p>
-            </div>
-            <div class="producto"><img src="img/285764-300-300.png" loading="lazy" alt="anillo3">
-                <p>Anillo 3</p>
-            </div>
-            <div class="producto"><img src="img/286196-300-300.png" loading="lazy" alt="anillo4">
-                <p>Anillo 4</p>
-            </div>
-        </div>
+    <!-- ===== MUJER ===== -->
+    <section class="banner" id="mujer" aria-label="Colección mujer">
+      <img src="img/inicio mujer.png" loading="lazy" alt="Joyas para mujer presentadas en estuche elegante" />
+      <div class="banner__text">
+        <h2>Mujer</h2>
+        <p>Detalles que iluminan cada momento.</p>
+      </div>
     </section>
 
-    <!-- SECCIÓN HOMBRE -->
-    <section class="banner">
-        <img src="img/freepik__a-man-with-thalia-brand-bracelets-in-a-modern-sunl__80699.png" loading="lazy"  alt="Hombre joyería">
-        <div class="texto-banner">
-            <h3>HOMBRES<br>Resalta tu pureza</h3>
-        </div>
+    <!-- ===== ANILLOS ===== -->
+    <section class="section productos">
+      <header class="section__header">
+        <h2>Anillos</h2>
+        <p>Compromiso, estilo y personalidad en cada diseño.</p>
+      </header>
+      <div class="grid">
+        <article class="card producto" data-name="Anillo 1" data-price="300000" data-img="img/285070-300-300.png">
+          <img src="img/285070-300-300.png" loading="lazy" alt="Anillo 1" />
+          <h3>Anillos estilo premium, ligeros y sofisticados</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Anillo 2" data-price="450000" data-img="img/285343-300-300.png">
+          <img src="img/285343-300-300.png" loading="lazy" alt="Anillo 2" />
+          <h3>Anillos modernos con acabados de alta calidad</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Anillo 3" data-price="520000" data-img="img/285764-300-300.png">
+          <img src="img/285764-300-300.png" loading="lazy" alt="Anillo 3" />
+          <h3>Anillos minimalistas en acero inoxidable.</h3>
+          
+          
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+
+        <article class="card producto" data-name="Anillo 4" data-price="610000" data-img="img/286196-300-300.png">
+          <img src="img/286196-300-300.png" loading="lazy" alt="Anillo 4" />
+          <h3>Anillos elegantes con brillo duradero</h3>
+          <button class="btn-add-cart">Agregar al carrito</button>
+        </article>
+      </div>
     </section>
 
-    <!-- NEWSLETTER -->
-    <footer class="piedepagina">
-        <div class="social">
-            <a href="#">🔗</a>
-            <a href="#">📷</a>
-            <a href="#">🎥</a>
-            <a href="#">🐦</a>
-        </div>
-        <div class="text">
-            <h4>¡ÚNETE A NUESTRO REDES SOLCIALES!</h4>
-            <p>Inscríbete a nuestro tienda y obtén notificaciones sobre nuevos productos y promociones.</p>
-        </div>
-    </footer>
+    <!-- ===== HOMBRE ===== -->
+    <section class="banner" id="hombre" aria-label="Colección hombre">
+      <img src="img/ininci0hombre.png" loading="lazy" alt="Hombre usando brazaletes elegantes" />
+      <div class="banner__text banner__text--right">
+        <h2>Hombre</h2>
+        <p>Fuerza y estilo en piezas únicas.</p>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- ===== SOMOS ===== -->
+    <section class="section section--text" id="somos">
+      <h2>Somos Thalia Joyería</h2>
+      <p>
+        Creamos joyas con materiales certificados, procesos responsables y un diseño pensado
+        para acompañar tus momentos más importantes. Cada pieza es curada con detalle para
+        brindarte elegancia y confianza.
+      </p>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="section section--text" id="contacto">
+      <h2>Contáctanos</h2>
+      <p>Escríbenos para asesoría personalizada o compras:</p>
+      <ul class="contact-list">
+        <li><i class="fa-brands fa-whatsapp"></i> +57 300 000 0000</li>
+        <li><i class="fa-solid fa-envelope"></i> contacto@thaliajoyeria.com</li>
+        <li><i class="fa-solid fa-location-dot"></i> Cali, Colombia</li>
+      </ul>
+    </section>
+
+    <!-- ===== CARRITO ===== -->
+    <section class="section cart" id="carrito" aria-label="Carrito de compras">
+      <header class="section__header">
+        <h2>Carrito de compras</h2>
+        <p id="cart-empty">Tu carrito está vacío. Agrega productos para verlos aquí.</p>
+      </header>
+
+      <div class="cart__content">
+        <div class="cart__table-wrapper">
+          <table class="cart__table" aria-describedby="cart-summary">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="cart-body">
+              <!-- Filas generadas por JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="cart__summary" id="cart-summary" aria-label="Resumen del carrito">
+          <div class="cart__summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">$0</span>
+          </div>
+          <button class="cart__btn-checkout">PROCEDER AL PAGO</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="footer__social">
+      <a href="https://web.whatsapp.com/" aria-label="WhatsApp" ><img src="img/ICONO WHA.png"></a>
+      <a href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fthalia.joyeria%2F%3Figsh%3DNzhrNmxvdTc4azc0&is_from_rle" aria-label="Instagram"><img src="img/ICNO INSTA.png"></a>
+      <a href="https://www.tiktok.com/@thaliajoyerias" aria-label="TikTok"><img src="img/ICNO TIK.png"></a>
+      <a href="https://www.facebook.com/caroline.hernandez.5059?rdid=HmBkvvnYhqHFINFn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17RBQitJJX%2F#" aria-label="facebook"><img src="img/ICONO FACE.png"></a>
+    </div>
+    <div class="footer__text">
+      <h3>Únete a nuestras redes</h3>
+      <p>Descubre lanzamientos, promociones y colecciones exclusivas.</p>
+    </div>
+    <p class="footer__copy">© 2025 Thalia Joyería. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 
 </html>
